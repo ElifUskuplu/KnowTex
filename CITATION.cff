@@ -4,8 +4,7 @@ type: software
 title: "KnowTeX: dependency graphs of definitions, theorems and proofs from LaTeX and Markdown"
 version: 2.0.0
 date-released: 2026-11-21
-# doi: fill in once the release is archived on Zenodo
-# doi: 10.5281/zenodo.XXXXXXX
+doi: 10.5281/zenodo.24736331
 license: Apache-2.0
 repository-code: "https://github.com/ElifUskuplu/KnowTex"
 url: "https://elifuskuplu.github.io/KnowTex/"
